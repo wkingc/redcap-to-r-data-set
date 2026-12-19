@@ -1,0 +1,21 @@
+{
+  "name": "REDCap to R",
+  "build": { "dockerfile": "Dockerfile" },
+  "remoteUser": "vscode",
+  "mounts": [
+    "source=redcap-to-r-renv-cache,target=/home/vscode/.cache/R/renv,type=volume"
+  ],
+  "containerEnv": {
+    "RENV_PATHS_LIBRARY": "/home/vscode/renv-library"
+  },
+  "postCreateCommand": "Rscript -e 'renv::restore(prompt = FALSE)'",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "openai.chatgpt",
+        "ms-vscode.live-server",
+        "quarto.quarto"
+      ]
+    }
+  }
+}
