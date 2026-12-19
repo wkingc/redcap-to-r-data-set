@@ -1,7 +1,7 @@
 ---
 title: "REDCap to R Data Set"
 author: "Wade K. Copeland"
-date: last-modified
+date: today
 date-format: "MMMM DD, YYYY"
 output-file: index.html
 bibliography: references.bib
